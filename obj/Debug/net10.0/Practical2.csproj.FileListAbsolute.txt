@@ -12,3 +12,4 @@ C:\Users\ASUS\Documents\rab2(П.К.С)\Practical2\obj\Debug\net10.0\refint\Pract
 C:\Users\ASUS\Documents\rab2(П.К.С)\Practical2\obj\Debug\net10.0\Practical2.pdb
 C:\Users\ASUS\Documents\rab2(П.К.С)\Practical2\obj\Debug\net10.0\Practical2.genruntimeconfig.cache
 C:\Users\ASUS\Documents\rab2(П.К.С)\Practical2\obj\Debug\net10.0\ref\Practical2.dll
+C:\Users\ASUS\Documents\rab2(П.К.С)\Practical2\obj\Debug\net10.0\Practical2.sourcelink.json
